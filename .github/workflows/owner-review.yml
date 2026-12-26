@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           repository: pedromagalhaes/ai-delivery-sandbox
-          ref: a3d8c138330c5b996b45dee77550fe0687b97693
+          ref: e1a491a82e56ddaf274b49add73f1fa3e253a2e8
           path: pipeline
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
@@ -35,7 +35,7 @@ jobs:
           package-manager-cache: false
       - run: node pipeline/scripts/controller.ts review
         env:
-          ENGINE_SHA: a3d8c138330c5b996b45dee77550fe0687b97693
+          ENGINE_SHA: e1a491a82e56ddaf274b49add73f1fa3e253a2e8
       - run: node pipeline/scripts/platform-cli.ts validate
       - run: node pipeline/scripts/owner-review.ts
         env:
