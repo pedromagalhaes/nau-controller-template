@@ -26,7 +26,7 @@ on:
         description: Approved Jira transition ID for delivery
         type: string
       manual_qa:
-        description: Apply reviewed runs-empty-v1 copy only (deliver, project agent, no AI)
+        description: Apply reviewed runs-empty-v2 copy only (deliver, project agent, no AI)
         type: boolean
         default: false
       public_demo:
@@ -41,7 +41,7 @@ permissions:
 jobs:
   nau:
     name: NAU
-    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-delivery.yml@e1a491a82e56ddaf274b49add73f1fa3e253a2e8
+    uses: pedromagalhaes/ai-delivery-sandbox/.github/workflows/jira-delivery.yml@bfb69f76b1f50c5970b1a90ddda9fb46ea343289
     with:
       target: ${{ inputs.target }}
       agent: ${{ inputs.agent }}
